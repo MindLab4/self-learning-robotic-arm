@@ -1,14 +1,20 @@
-# 3D-printed robot arm
+<img src="assets/self-learning-arm.svg" width="100%" alt="An orange robotic arm lifting a red block, beside a chart whose line climbs as the arm learns">
 
-A small robot arm with a parallel gripper: four arm joints plus the gripper, driven by hobby servos.
-It was designed in SolidCraft, simulated in MuJoCo, and trained with reinforcement learning to pick up a cube.
+# Self-Learning Robotic Arm
 
-![The arm picking up a cube in simulation](simulation/parallel_pick_test.png)
+A 3D-printed arm that teaches itself to pick things up. It has four joints and a parallel gripper, all driven by hobby servos. Instead of being programmed move by move, it practised in a simulator until it could find a cube, grip it and lift it.
 
-> **Status:** all results below are from simulation. The real arm has not been built yet, so part fit
+A [MindLab](https://github.com/MindLab4) project, winter 2026. Designed in SolidCraft, simulated in MuJoCo and trained with reinforcement learning.
+
+## The arm in simulation
+
+<img src="simulation/parallel_pick_test.png" width="100%" alt="Four steps in simulation: the arm above a blue cube, reaching down, gripping it and lifting it">
+
+> [!NOTE]
+> All results below are from simulation. The real arm has not been built yet, so part fit
 > and strength are untested.
 
-## What is here
+## What's in this repository
 
 | Folder or file | Contents |
 |---|---|
@@ -19,7 +25,7 @@ It was designed in SolidCraft, simulated in MuJoCo, and trained with reinforceme
 
 The STL files inside `simulation/` are joined shapes for the simulator. **Print only the ones in `stl/`.**
 
-## Parts to buy
+## Parts
 
 | Type | Items |
 |---|---|
@@ -38,7 +44,7 @@ Suggested electronics (not part of the design): Arduino Uno or ESP32, PCA9685 se
 - Grip pads in TPU, or cut from a 1 mm rubber sheet.
 - Start with `Gripper_Frame` (MG90S) and `Turret` (MG996R) to check that your servos fit.
 
-## Simulation
+## Try it
 
 Made with Python 3.12 on Windows.
 
