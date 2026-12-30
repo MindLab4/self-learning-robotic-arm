@@ -6,13 +6,57 @@ A 3D-printed arm that teaches itself to pick things up. It has four joints and a
 
 A [MindLab](https://github.com/MindLab4) project, winter 2026. Designed in SolidCraft, simulated in MuJoCo and trained with reinforcement learning.
 
-## The arm in simulation
+## See it work
 
-<img src="simulation/parallel_pick_test.png" width="100%" alt="Four steps in simulation: the arm above a blue cube, reaching down, gripping it and lifting it">
+<a href="media/demo.mp4"><img src="media/pick-up.gif" width="100%" alt="The trained arm reaching down, gripping a small blue cube and lifting it"></a>
+
+The trained arm picking up a cube in simulation. [Watch in full quality](media/demo.mp4)
+
+### Before and after training
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/before-training.gif" width="100%" alt="The untrained arm moving about without reaching the cube">
+      <p>Before training: it moves at random and misses the cube.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/after-training.gif" width="100%" alt="The trained arm gripping the cube and lifting it">
+      <p>After training: it goes straight to the cube, grips it and lifts it.</p>
+    </td>
+  </tr>
+</table>
+
+### The design
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/cad-design.png" width="100%" alt="The complete arm standing upright in the CAD program">
+      <p>The complete arm in SolidCraft, with its motors in place.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/assembly.gif" width="100%" alt="The parts of the arm coming together one by one">
+      <p>How the main sections fit together.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/gripper.gif" width="100%" alt="Two white fingers opening and closing, driven by a pair of yellow gears">
+      <p>One motor drives both fingers through a pair of gears, and they stay parallel.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/close-up.gif" width="100%" alt="Close-up of the gripper closing on the cube and lifting it">
+      <p>The grip up close, in slow motion.</p>
+    </td>
+  </tr>
+</table>
+
+**See the parts in 3D:** open any file in [`stl/`](stl) and GitHub shows it as a model you can turn with the mouse. Try the [turret](stl/Turret.stl), the [upper arm](stl/Upper_Arm.stl) or the [gripper frame](stl/Gripper_Frame.stl).
 
 > [!NOTE]
-> All results below are from simulation. The real arm has not been built yet, so part fit
-> and strength are untested.
+> The clips and results on this page are from simulation. The real arm has not been built yet, so there are
+> no photos of it, and part fit and strength are untested.
 
 ## What's in this repository
 
@@ -20,6 +64,7 @@ A [MindLab](https://github.com/MindLab4) project, winter 2026. Designed in Solid
 |---|---|
 | `design/` | The CAD design, opens in SolidCraft |
 | `stl/` | The 18 printable parts, already turned flat for printing |
+| `media/` | The pictures and clips on this page |
 | `simulation/` | MuJoCo models, training and test scripts, trained models |
 | `Robot Arm Shopping List.xlsx` | Shopping list with prices to fill in |
 
