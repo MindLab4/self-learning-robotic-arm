@@ -2,7 +2,7 @@
 
 # Self-Learning Robotic Arm
 
-A 3D-printed arm that teaches itself to pick things up. It has four joints and a parallel gripper, all driven by hobby servos. Instead of being programmed move by move, it practised in a simulator until it could find a cube, grip it and lift it.
+A 3D-printed arm that teaches itself to pick things up. It has four joints and a parallel gripper, all driven by hobby servos. Instead of being programmed move by move, it practised in a simulator until it could reach a cube, grip it and lift it.
 
 A [MindLab](https://github.com/MindLab4) project, winter 2026. Designed in SolidCraft, simulated in MuJoCo and trained with reinforcement learning.
 
