@@ -1,0 +1,123 @@
+﻿   81,920 steps    17 s   gripping  14% of the time   lift while gripping  36 mm   picked up   3%
+  163,840 steps    26 s   gripping  23% of the time   lift while gripping  71 mm   picked up   5%
+  245,760 steps    33 s   gripping  23% of the time   lift while gripping 105 mm   picked up   8%
+  327,680 steps    41 s   gripping  29% of the time   lift while gripping 102 mm   picked up  11%
+  409,600 steps    49 s   gripping  37% of the time   lift while gripping 114 mm   picked up  19%
+  491,520 steps    57 s   gripping  44% of the time   lift while gripping 120 mm   picked up  32%
+  573,440 steps    65 s   gripping  45% of the time   lift while gripping 120 mm   picked up  41%
+  655,360 steps    73 s   gripping  51% of the time   lift while gripping 131 mm   picked up  51%
+  737,280 steps    82 s   gripping  59% of the time   lift while gripping 134 mm   picked up  63%
+  819,200 steps    90 s   gripping  64% of the time   lift while gripping 132 mm   picked up  75%
+  901,120 steps    98 s   gripping  66% of the time   lift while gripping 130 mm   picked up  79%
+  983,040 steps   106 s   gripping  71% of the time   lift while gripping 126 mm   picked up  87%
+1,064,960 steps   114 s   gripping  74% of the time   lift while gripping 122 mm   picked up  90%
+1,146,880 steps   122 s   gripping  75% of the time   lift while gripping 115 mm   picked up  92%
+1,228,800 steps   130 s   gripping  78% of the time   lift while gripping 113 mm   picked up  92%
+1,310,720 steps   139 s   gripping  79% of the time   lift while gripping 113 mm   picked up  95%
+1,392,640 steps   147 s   gripping  81% of the time   lift while gripping 112 mm   picked up  94%
+1,474,560 steps   154 s   gripping  80% of the time   lift while gripping 107 mm   picked up  95%
+1,556,480 steps   163 s   gripping  82% of the time   lift while gripping 106 mm   picked up  96%
+1,638,400 steps   170 s   gripping  83% of the time   lift while gripping 114 mm   picked up  96%
+1,720,320 steps   178 s   gripping  84% of the time   lift while gripping 117 mm   picked up  96%
+1,802,240 steps   186 s   gripping  84% of the time   lift while gripping 113 mm   picked up  98%
+1,884,160 steps   194 s   gripping  84% of the time   lift while gripping 114 mm   picked up  97%
+1,966,080 steps   202 s   gripping  83% of the time   lift while gripping 122 mm   picked up  98%
+2,048,000 steps   209 s   gripping  84% of the time   lift while gripping 126 mm   picked up  97%
+2,129,920 steps   217 s   gripping  84% of the time   lift while gripping 129 mm   picked up  97%
+2,211,840 steps   225 s   gripping  84% of the time   lift while gripping 127 mm   picked up  97%
+2,293,760 steps   233 s   gripping  85% of the time   lift while gripping 128 mm   picked up  97%
+2,375,680 steps   240 s   gripping  86% of the time   lift while gripping 131 mm   picked up  97%
+2,457,600 steps   249 s   gripping  85% of the time   lift while gripping 131 mm   picked up  97%
+2,539,520 steps   256 s   gripping  86% of the time   lift while gripping 130 mm   picked up  97%
+2,621,440 steps   264 s   gripping  86% of the time   lift while gripping 127 mm   picked up  98%
+2,703,360 steps   272 s   gripping  86% of the time   lift while gripping 120 mm   picked up  99%
+2,785,280 steps   279 s   gripping  87% of the time   lift while gripping 112 mm   picked up  99%
+2,867,200 steps   287 s   gripping  88% of the time   lift while gripping 116 mm   picked up  99%
+2,949,120 steps   295 s   gripping  87% of the time   lift while gripping 113 mm   picked up  98%
+3,031,040 steps   303 s   gripping  89% of the time   lift while gripping 112 mm   picked up  99%
+3,112,960 steps   309 s   gripping  89% of the time   lift while gripping  94 mm   picked up  99%
+3,194,880 steps   317 s   gripping  88% of the time   lift while gripping  96 mm   picked up  99%
+3,276,800 steps   324 s   gripping  89% of the time   lift while gripping 103 mm   picked up  99%
+3,358,720 steps   332 s   gripping  88% of the time   lift while gripping  96 mm   picked up  99%
+3,440,640 steps   341 s   gripping  88% of the time   lift while gripping  94 mm   picked up  99%
+3,522,560 steps   348 s   gripping  88% of the time   lift while gripping  93 mm   picked up  98%
+3,604,480 steps   356 s   gripping  88% of the time   lift while gripping  95 mm   picked up  99%
+3,686,400 steps   365 s   gripping  89% of the time   lift while gripping  97 mm   picked up  99%
+3,768,320 steps   373 s   gripping  89% of the time   lift while gripping 103 mm   picked up  99%
+3,850,240 steps   381 s   gripping  89% of the time   lift while gripping 104 mm   picked up  99%
+3,932,160 steps   388 s   gripping  89% of the time   lift while gripping 102 mm   picked up  99%
+4,014,080 steps   395 s   gripping  89% of the time   lift while gripping  89 mm   picked up  99%
+4,096,000 steps   402 s   gripping  89% of the time   lift while gripping  95 mm   picked up  99%
+4,177,920 steps   410 s   gripping  89% of the time   lift while gripping  92 mm   picked up  99%
+4,259,840 steps   417 s   gripping  89% of the time   lift while gripping  92 mm   picked up  99%
+4,341,760 steps   424 s   gripping  90% of the time   lift while gripping  98 mm   picked up  99%
+4,423,680 steps   431 s   gripping  90% of the time   lift while gripping  93 mm   picked up  99%
+4,505,600 steps   438 s   gripping  91% of the time   lift while gripping  97 mm   picked up  99%
+4,587,520 steps   446 s   gripping  90% of the time   lift while gripping  97 mm   picked up  98%
+4,669,440 steps   453 s   gripping  90% of the time   lift while gripping 101 mm   picked up  99%
+4,751,360 steps   461 s   gripping  91% of the time   lift while gripping 109 mm   picked up  99%
+4,833,280 steps   467 s   gripping  90% of the time   lift while gripping 107 mm   picked up 100%
+4,915,200 steps   475 s   gripping  91% of the time   lift while gripping 101 mm   picked up 100%
+4,997,120 steps   482 s   gripping  91% of the time   lift while gripping  97 mm   picked up  99%
+5,079,040 steps   489 s   gripping  91% of the time   lift while gripping  98 mm   picked up  99%
+5,160,960 steps   497 s   gripping  91% of the time   lift while gripping 103 mm   picked up  99%
+5,242,880 steps   504 s   gripping  90% of the time   lift while gripping 113 mm   picked up  99%
+5,324,800 steps   511 s   gripping  90% of the time   lift while gripping 108 mm   picked up  99%
+5,406,720 steps   519 s   gripping  90% of the time   lift while gripping 115 mm   picked up 100%
+5,488,640 steps   526 s   gripping  90% of the time   lift while gripping 121 mm   picked up 100%
+5,570,560 steps   534 s   gripping  91% of the time   lift while gripping 119 mm   picked up 100%
+5,652,480 steps   541 s   gripping  91% of the time   lift while gripping 119 mm   picked up  99%
+5,734,400 steps   548 s   gripping  91% of the time   lift while gripping 116 mm   picked up  99%
+5,816,320 steps   557 s   gripping  90% of the time   lift while gripping 115 mm   picked up  99%
+5,898,240 steps   565 s   gripping  91% of the time   lift while gripping 115 mm   picked up 100%
+5,980,160 steps   572 s   gripping  92% of the time   lift while gripping 111 mm   picked up  99%
+6,062,080 steps   580 s   gripping  91% of the time   lift while gripping 111 mm   picked up 100%
+6,144,000 steps   588 s   gripping  91% of the time   lift while gripping 109 mm   picked up 100%
+6,225,920 steps   596 s   gripping  91% of the time   lift while gripping 108 mm   picked up  99%
+6,307,840 steps   604 s   gripping  91% of the time   lift while gripping 114 mm   picked up 100%
+6,389,760 steps   612 s   gripping  91% of the time   lift while gripping 111 mm   picked up  99%
+6,471,680 steps   620 s   gripping  91% of the time   lift while gripping 107 mm   picked up  99%
+6,553,600 steps   627 s   gripping  91% of the time   lift while gripping 104 mm   picked up  99%
+6,635,520 steps   635 s   gripping  91% of the time   lift while gripping  91 mm   picked up 100%
+6,717,440 steps   644 s   gripping  92% of the time   lift while gripping  93 mm   picked up  99%
+6,799,360 steps   652 s   gripping  91% of the time   lift while gripping  96 mm   picked up 100%
+6,881,280 steps   659 s   gripping  91% of the time   lift while gripping 101 mm   picked up  99%
+6,963,200 steps   667 s   gripping  91% of the time   lift while gripping 102 mm   picked up  99%
+7,045,120 steps   675 s   gripping  92% of the time   lift while gripping  98 mm   picked up  99%
+7,127,040 steps   683 s   gripping  92% of the time   lift while gripping  98 mm   picked up  99%
+7,208,960 steps   691 s   gripping  92% of the time   lift while gripping  98 mm   picked up 100%
+7,290,880 steps   699 s   gripping  91% of the time   lift while gripping  93 mm   picked up  99%
+7,372,800 steps   707 s   gripping  92% of the time   lift while gripping  95 mm   picked up  99%
+7,454,720 steps   715 s   gripping  91% of the time   lift while gripping  95 mm   picked up  99%
+7,536,640 steps   723 s   gripping  91% of the time   lift while gripping  92 mm   picked up  98%
+7,618,560 steps   731 s   gripping  92% of the time   lift while gripping  93 mm   picked up 100%
+7,700,480 steps   740 s   gripping  92% of the time   lift while gripping  91 mm   picked up  99%
+7,782,400 steps   748 s   gripping  92% of the time   lift while gripping  94 mm   picked up 100%
+7,864,320 steps   756 s   gripping  92% of the time   lift while gripping  97 mm   picked up  99%
+7,946,240 steps   764 s   gripping  92% of the time   lift while gripping  97 mm   picked up  98%
+8,028,160 steps   772 s   gripping  92% of the time   lift while gripping  96 mm   picked up  99%
+8,110,080 steps   781 s   gripping  92% of the time   lift while gripping  96 mm   picked up  99%
+8,192,000 steps   789 s   gripping  92% of the time   lift while gripping  94 mm   picked up 100%
+8,273,920 steps   798 s   gripping  92% of the time   lift while gripping  93 mm   picked up  99%
+8,355,840 steps   806 s   gripping  92% of the time   lift while gripping  97 mm   picked up 100%
+8,437,760 steps   814 s   gripping  92% of the time   lift while gripping  99 mm   picked up 100%
+8,519,680 steps   821 s   gripping  92% of the time   lift while gripping  98 mm   picked up 100%
+8,601,600 steps   829 s   gripping  92% of the time   lift while gripping  96 mm   picked up 100%
+8,683,520 steps   837 s   gripping  92% of the time   lift while gripping  96 mm   picked up 100%
+8,765,440 steps   845 s   gripping  92% of the time   lift while gripping  96 mm   picked up 100%
+8,847,360 steps   852 s   gripping  92% of the time   lift while gripping  96 mm   picked up 100%
+8,929,280 steps   860 s   gripping  91% of the time   lift while gripping  97 mm   picked up 100%
+9,011,200 steps   868 s   gripping  92% of the time   lift while gripping  99 mm   picked up  99%
+9,093,120 steps   875 s   gripping  92% of the time   lift while gripping 101 mm   picked up 100%
+9,175,040 steps   883 s   gripping  93% of the time   lift while gripping 104 mm   picked up 100%
+9,256,960 steps   891 s   gripping  92% of the time   lift while gripping 104 mm   picked up 100%
+9,338,880 steps   899 s   gripping  93% of the time   lift while gripping 102 mm   picked up 100%
+9,420,800 steps   906 s   gripping  92% of the time   lift while gripping 105 mm   picked up 100%
+9,502,720 steps   914 s   gripping  92% of the time   lift while gripping 103 mm   picked up 100%
+9,584,640 steps   922 s   gripping  92% of the time   lift while gripping 100 mm   picked up 100%
+9,666,560 steps   930 s   gripping  92% of the time   lift while gripping 103 mm   picked up 100%
+9,748,480 steps   937 s   gripping  92% of the time   lift while gripping 103 mm   picked up  99%
+9,830,400 steps   945 s   gripping  92% of the time   lift while gripping 101 mm   picked up 100%
+9,912,320 steps   953 s   gripping  92% of the time   lift while gripping 102 mm   picked up 100%
+9,994,240 steps   960 s   gripping  92% of the time   lift while gripping 102 mm   picked up  99%
+saved pick_policy_parallel.zip

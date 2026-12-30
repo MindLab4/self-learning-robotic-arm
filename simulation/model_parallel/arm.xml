@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<!-- Exported by SolidCraft; units: m, kg, rad -->
+<mujoco model="arm2">
+  <compiler angle="radian" autolimits="true"/>
+  <asset>
+    <mesh name="arm2-Base_Assembly" file="arm2-Base_Assembly.stl"/>
+    <mesh name="arm2-Turret_Assembly" file="arm2-Turret_Assembly.stl"/>
+    <mesh name="arm2-Shoulder_Pinion_Assembly" file="arm2-Shoulder_Pinion_Assembly.stl"/>
+    <mesh name="arm2-Upper_Arm_Assembly" file="arm2-Upper_Arm_Assembly.stl"/>
+    <mesh name="arm2-Elbow_Pinion_Assembly" file="arm2-Elbow_Pinion_Assembly.stl"/>
+    <mesh name="arm2-Forearm_Assembly" file="arm2-Forearm_Assembly.stl"/>
+    <mesh name="arm2-Gripper_Assembly" file="arm2-Gripper_Assembly.stl"/>
+    <mesh name="arm2-Left_Driver" file="arm2-Left_Driver.stl"/>
+    <mesh name="arm2-Right_Driver" file="arm2-Right_Driver.stl"/>
+    <mesh name="arm2-Left_Follower" file="arm2-Left_Follower.stl"/>
+    <mesh name="arm2-Right_Follower" file="arm2-Right_Follower.stl"/>
+    <mesh name="arm2-Left_Finger" file="arm2-Left_Finger.stl"/>
+    <mesh name="arm2-Right_Finger" file="arm2-Right_Finger.stl"/>
+  </asset>
+  <worldbody>
+    <body name="Base_Assembly" pos="0 0 0" xyaxes="1 0 0 0 1 0">
+      <inertial pos="0.0011391638247427503 -1.287445747697446e-17 0.02102730171714229" mass="0.6791346836688527" fullinertia="0.001572383185329942 0.0015295337003181028 0.002571280946356266 -5.552042427706796e-20 7.0144666239266465e-6 -2.0295827955301201e-19"/>
+      <geom type="mesh" mesh="arm2-Base_Assembly" pos="0 0 0" xyaxes="1 0 0 0 1 0" rgba="0.29019609093666077 0.32156863808631897 0.3686274588108063 1"/>
+      <body name="Turret_Assembly" pos="0 0 0.0585" xyaxes="0 1 0 -1 0 0">
+        <inertial pos="-0.0014996600173552994 -0.0020904666154193995 0.01621298574470215" mass="0.26092973377217843" fullinertia="2.438750371962396e-4 2.8618272041272693e-4 3.4157325335089275e-4 -2.934329425594902e-6 4.367526134336044e-6 4.96750024686648e-6"/>
+        <joint name="J1_Base_Yaw" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-1.5707963267948966 1.5707963267948966"/>
+        <geom type="mesh" mesh="arm2-Turret_Assembly" pos="0 0 -0.0585" xyaxes="0 -1 0 1 0 0" rgba="0.7254902124404907 0.7450980544090271 0.772549033164978 1"/>
+        <body name="Upper_Arm_Assembly" pos="-0.0385 -2.4868995751603507e-17 0.06549999999999999" xyaxes="0 -1 0 0 0 1">
+          <inertial pos="-5.110113547414733e-6 0.04337850772005908 -0.03590407398660991" mass="0.10897386277847426" fullinertia="2.491579847378111e-4 3.238174219247646e-5 2.275792305604867e-4 3.4342930671039905e-8 5.932921529212592e-9 -1.7605279254137723e-5"/>
+          <joint name="J2_Shoulder" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-1.7453292519943295 0.3490658503988659"/>
+          <geom type="mesh" mesh="arm2-Upper_Arm_Assembly" pos="1.1546319456101629e-17 -0.124 -0.0385" xyaxes="1 0 0 0 0 -1" rgba="0.9411764740943909 0.49803921580314636 0.10196078568696976 1"/>
+          <body name="Forearm_Assembly" pos="3.730349362740526e-17 0.11999999999999995 -0.053899999999999997" xyaxes="1 0 0 0 -1 0">
+            <inertial pos="-9.13751233943788e-6 -0.052429188436512245 -0.020705952949251268" mass="0.06094315299543792" fullinertia="9.513732350076073e-5 1.6468114796181826e-5 8.224912590115555e-5 -3.15303640981443e-8 -2.1963167975955844e-9 -7.839387264703049e-6"/>
+            <joint name="J3_Elbow" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="0 1.5707963267948966"/>
+            <geom type="mesh" mesh="arm2-Forearm_Assembly" pos="-1.3322676295501879e-18 0.244 -0.0154" xyaxes="1 0 0 0 0 1" rgba="0.9411764740943909 0.49803921580314636 0.10196078568696976 1"/>
+            <body name="Gripper_Assembly" pos="-2.97539770599542e-17 -0.1 -0.0436" xyaxes="1 0 0 0 -1 0">
+              <inertial pos="-0.002440307818643245 0.028213355754372605 -0.021985130159429846" mass="0.037286510591963085" fullinertia="1.6186779660439668e-5 1.308694677312416e-5 1.5569218568019704e-5 9.496253188054227e-7 6.905596012997259e-7 9.762915100285975e-7"/>
+              <joint name="J4_Wrist" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-1.5707963267948966 1.5707963267948966"/>
+              <geom type="mesh" mesh="arm2-Gripper_Assembly" pos="-8.881784197001253e-19 -0.34400000000000003 -0.0282" xyaxes="1 0 0 0 0 -1" rgba="0.7254902124404907 0.7450980544090271 0.772549033164978 1"/>
+              <body name="Left_Driver" pos="-0.01200000000000002 0.044 -0.0332" xyaxes="1 0 0 0 -1 0">
+                <inertial pos="-2.517589463624962e-17 -0.009834885176377144 0.002695763266634737" mass="0.0053773295416889" fullinertia="9.740951394801459e-7 1.5879487730784138e-7 1.0995349752148295e-6 2.7519796130056634e-23 -1.382550005846429e-23 4.1599994903750095e-9"/>
+                <joint name="J5_Gripper" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.6981317007977318 0"/>
+                <geom type="mesh" mesh="arm2-Left_Driver" pos="0.011999999999999974 0.388 -0.005" xyaxes="1 0 0 0 0 1" rgba="0.7254902124404907 0.7450980544090271 0.772549033164978 1"/>
+                <body name="Left_Finger" pos="-5.329070518200751e-17 -0.032 0.005699999999999999" xyaxes="1 0 0 0 1 0">
+                  <inertial pos="-0.0014382246678003427 -0.008037041375830976 0.0027938585465067272" mass="0.007254446472865867" fullinertia="1.2106747336222484e-6 7.732057804150603e-7 1.8864765361921044e-6 6.723072078707943e-7 5.4490404069820334e-8 -7.27878699068637e-8"/>
+                  <joint name="Left_Finger_Pivot" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="0 0.6981317007977318"/>
+                  <geom type="mesh" mesh="arm2-Left_Finger" pos="0.011999999999999962 0.42 -0.0107" xyaxes="1 0 0 0 0 1" rgba="0.9098039269447327 0.9176470637321472 0.929411768913269 1"/>
+                </body>
+              </body>
+              <body name="Right_Driver" pos="0.011999999999999985 0.04399999999999994 -0.0349" xyaxes="1 0 0 0 -1 0">
+                <inertial pos="-2.4990663826649218e-17 -0.009865712372611938 0.0010514375182513224" mass="0.005384365722264132" fullinertia="9.737224624660128e-7 1.5849467360926206e-7 1.1003087117283878e-6 1.0027869844835395e-22 -9.4071622340214e-24 1.2035460595361157e-9"/>
+                <joint name="Right_Driver_Pivot" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="0 0.6981317007977318"/>
+                <geom type="mesh" mesh="arm2-Right_Driver" pos="-0.012000000000000025 0.388 -0.0067" xyaxes="1 0 0 0 0 1" rgba="0.9490196108818054 0.7607843279838562 0.1882352977991104 1"/>
+                <body name="Right_Finger" pos="-5.1514348342607266e-17 -0.032 0.004" xyaxes="1 0 0 0 1 0">
+                  <inertial pos="0.0014382246678002698 -0.008037041375830974 0.0027938585465067272" mass="0.0072544464728658675" fullinertia="1.2106747336222482e-6 7.732057804150598e-7 1.8864765361921048e-6 -6.723072078707945e-7 -5.4490404069820367e-8 -7.278786990686367e-8"/>
+                  <joint name="Right_Finger_Pivot" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.6981317007977318 0"/>
+                  <geom type="mesh" mesh="arm2-Right_Finger" pos="-0.012000000000000035 0.42 -0.0107" xyaxes="1 0 0 0 0 1" rgba="0.9098039269447327 0.9176470637321472 0.929411768913269 1"/>
+                </body>
+              </body>
+              <body name="Left_Follower" pos="-0.02999999999999996 0.036000000000000004 -0.0349" xyaxes="1 0 0 0 -1 0">
+                <inertial pos="2.0997684581603087e-17 -0.016000000000000004 0.001098971042544096" mass="0.0024855364077269824" fullinertia="4.0368007015259904e-7 2.4395964575516226e-8 4.1353950410796635e-7 -1.1074738484975145e-23 -1.792223339500474e-24 -3.5561831257524546e-23"/>
+                <joint name="Left_Follower_Pivot" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.6981317007977318 0"/>
+                <geom type="mesh" mesh="arm2-Left_Follower" pos="0.030000000000000023 0.38 -0.0067" xyaxes="1 0 0 0 0 1" rgba="0.9411764740943909 0.49803921580314636 0.10196078568696976 1"/>
+              </body>
+              <body name="Right_Follower" pos="0.03000000000000004 0.036000000000000004 -0.0349" xyaxes="1 0 0 0 -1 0">
+                <inertial pos="3.1337228126804674e-17 -0.016000000000000004 0.0010989710425440976" mass="0.0024855364077269832" fullinertia="4.036800701525992e-7 2.4395964575516232e-8 4.1353950410796646e-7 -6.104119342567169e-23 -5.001954133833665e-25 -2.0816681711721686e-23"/>
+                <joint name="Right_Follower_Pivot" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="0 0.6981317007977318"/>
+                <geom type="mesh" mesh="arm2-Right_Follower" pos="-0.02999999999999997 0.38 -0.006699999999999999" xyaxes="1 0 0 0 0 1" rgba="0.9411764740943909 0.49803921580314636 0.10196078568696976 1"/>
+              </body>
+            </body>
+          </body>
+          <body name="Elbow_Pinion_Assembly" pos="-8.881784197001253e-18 0.09600000000000002 -0.051000000000000004" xyaxes="1 0 0 0 -1 0">
+            <inertial pos="-3.314508936507827e-19 -2.8421709430404e-17 0.0033898628321194723" mass="0.002750835929029198" fullinertia="8.644452716731424e-8 8.82173896208535e-8 1.3333310703952532e-7 1.2558266520080028e-23 9.752536864916499e-24 -1.1307596311172851e-23"/>
+            <joint name="Elbow_Pinion_Turn" type="hinge" pos="0 0 0" axis="0 0 1" ref="0"/>
+            <geom type="mesh" mesh="arm2-Elbow_Pinion_Assembly" pos="-1.7763568394002505e-18 0.21999999999999997 -0.0125" xyaxes="1 0 0 0 0 1" rgba="0.7254902124404907 0.7450980544090271 0.772549033164978 1"/>
+          </body>
+        </body>
+        <body name="Shoulder_Pinion_Assembly" pos="0.0159 -8.881784197001253e-19 0.028" xyaxes="0 -1 0 0 0 -1">
+          <inertial pos="1.7430147222884038e-18 0 0.005134479833808061" mass="0.007616133328399881" fullinertia="4.958087159902237e-7 4.958087159902237e-7 8.14571757249074e-7 -9.310528250156599e-23 -8.58431778386365e-23 -6.038569014100058e-24"/>
+          <joint name="Shoulder_Pinion_Turn" type="hinge" pos="0 0 0" axis="0 0 1" ref="0"/>
+          <geom type="mesh" mesh="arm2-Shoulder_Pinion_Assembly" pos="-8.881784197001253e-19 0.08650000000000001 -0.0159" xyaxes="1 0 0 0 0 1" rgba="0.7254902124404907 0.7450980544090271 0.772549033164978 1"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="Shoulder_Pinion_Turn" joint1="Shoulder_Pinion_Turn" joint2="J2_Shoulder" polycoef="0 1.5 0 0 0"/>
+    <joint name="Elbow_Pinion_Turn" joint1="Elbow_Pinion_Turn" joint2="J3_Elbow" polycoef="0 -2 0 0 0"/>
+    <joint name="Right_Driver_Pivot" joint1="Right_Driver_Pivot" joint2="J5_Gripper" polycoef="0 -1 0 0 0"/>
+    <joint name="Left_Follower_Pivot" joint1="Left_Follower_Pivot" joint2="J5_Gripper" polycoef="0 1 0 0 0"/>
+    <joint name="Right_Follower_Pivot" joint1="Right_Follower_Pivot" joint2="J5_Gripper" polycoef="0 -1 0 0 0"/>
+    <joint name="Left_Finger_Pivot" joint1="Left_Finger_Pivot" joint2="J5_Gripper" polycoef="0 -1 0 0 0"/>
+    <joint name="Right_Finger_Pivot" joint1="Right_Finger_Pivot" joint2="J5_Gripper" polycoef="0 1 0 0 0"/>
+  </equality>
+  <actuator>
+    <motor name="J1_Base_Yaw" joint="J1_Base_Yaw"/>
+    <motor name="J2_Shoulder" joint="J2_Shoulder"/>
+    <motor name="J3_Elbow" joint="J3_Elbow"/>
+    <motor name="J4_Wrist" joint="J4_Wrist"/>
+    <motor name="J5_Gripper" joint="J5_Gripper"/>
+  </actuator>
+</mujoco>

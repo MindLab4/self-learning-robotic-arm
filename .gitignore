@@ -1,0 +1,5 @@
+__pycache__/
+MUJOCO_LOG.TXT
+simulation/pick_live.zip
+~$*.xlsx
+*.lock
